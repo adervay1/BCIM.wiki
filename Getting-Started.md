@@ -1,4 +1,4 @@
-This repository uses git submodules including the [CIMulator](https://github.com/adervay1/CIMulator) RTL design. 
+This repository uses git submodules to source the [CIMulator](https://github.com/adervay1/CIMulator) RTL design. 
 ```
 cd BCIM
 git submodule init
