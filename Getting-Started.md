@@ -12,3 +12,5 @@ git submodule update
 # Simulation
 
 Note: This RTL simulation was performed on ModelSim - Intel FPGA Starter Edition 2020.1; your results may vary.
+
+[sim.do](https://github.com/adervay1/BCIM/blob/main/TB/BCIM_tb/sim.do) 
